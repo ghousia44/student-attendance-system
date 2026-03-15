@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Attendance Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<h1>Student Attendance Dashboard</h1>
+
+<div class="controls">
+
+<input type="text" id="studentName" placeholder="Enter student name">
+
+<button onclick="addStudent()">Add Student</button>
+
+<input type="text" id="search" placeholder="Search student" onkeyup="searchStudent()">
+
+<button onclick="downloadReport()">Download Report</button>
+
+</div>
+
+<table>
+
+<thead>
+
+<tr>
+<th>Name</th>
+<th>Present</th>
+<th>Total</th>
+<th>Attendance %</th>
+<th>Delete</th>
+</tr>
+
+</thead>
+
+<tbody id="studentTable"></tbody>
+
+</table>
+
+<h2>Attendance Statistics</h2>
+
+<canvas id="attendanceChart" width="400" height="200"></canvas>
+
+<script src="script.js"></script>
+
+</body>
+</html>
